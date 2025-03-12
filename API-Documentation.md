@@ -4,15 +4,15 @@ Welcome to the API Documentation. Below, you will find links to the individual A
 
 ## List of APIs
 
-- [User API](./User_API.md)
-- [Product API](./Product_API.md)
-- [Order API](./Order_API.md)
-- [Shipping API](./Shipping_API.md)
-- [Bank API](./Bank_API.md)
-- [Coupon API](./Coupon_API.md)
-- [Store API](./Store_API.md)
-- [Notification API](./Notification_API.md)
-- [Gateway API](./Gateway_API.md)
+- [User API](./User%20API.md)
+- [Product API](./Product%20API.md)
+- [Order API](./Order%20API.md)
+- [Shipping API](./Shipping%20API.md)
+- [Bank API](./Bank%20API.md)
+- [Coupon API](./Coupon%20API.md)
+- [Store API](./Store%20API.md)
+- [Notification API](./Notification%20API.md)
+- [Gateway API](./Gateway%20API.md)
 
 Each API documentation contains the following details:
 - **Description**: Overview of the API's main functionality.
