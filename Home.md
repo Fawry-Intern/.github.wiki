@@ -35,5 +35,5 @@ Our system is composed of multiple microservices, each handling specific functio
 ---
 
 ## Documentation
-- [[API Documentations](https://chatgpt.com/c/API-Documentations)](API-Documentations)
-- [[Contribution Guide](https://chatgpt.com/c/Contribution-Guide)](Contribution-Guide)
+- [[API Documentations](API%20Documentation)
+- [[Contribution Guide](Contribution%20Guide)
