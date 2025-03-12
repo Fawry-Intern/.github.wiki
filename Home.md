@@ -35,5 +35,5 @@ Our system is composed of multiple microservices, each handling specific functio
 ---
 
 ## Documentation
-- [[API Documentations](API%20Documentation)
-- [[Contribution Guide](Contribution%20Guide)
+- [API Documentations](API%20Documentation)
+- [Contribution Guide](Contribution%20Guide)
