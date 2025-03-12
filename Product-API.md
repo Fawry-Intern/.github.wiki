@@ -57,6 +57,11 @@ classDiagram
         +Sends product update notifications
     }
 
+    %% Store API connections to other APIs
+    class GatewayAPI {
+        +Routes requests to Store API
+    }
+
     %% Relationships
     GatewayAPI --|> ProductAPI: routes requests
     StoreAPI --|> ProductAPI: fetches product details
