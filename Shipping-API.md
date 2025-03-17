@@ -1,4 +1,6 @@
-# End-points
+## Description
+The **Shipping API** handles the management of order shipments, including creating shipments, tracking them, updating their statuses, and managing delivery personnel. It provides endpoints for assigning delivery personnel, confirming deliveries, and handling shipment cancellations.
+
 ## **Endpoints**  
 
 ### **Order Shipments**  
