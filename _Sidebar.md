@@ -10,7 +10,7 @@
 - [Product API](Product%20API)
 - [Store API](Store%20API)
 - [User API](User%20API)
-- [User API](Shipping%20API)
+- [Shipping API](Shipping%20API)
 
 
 ## Developer Guide
