@@ -12,12 +12,10 @@ The **Shipping API** handles the management of order shipments, including creati
 ---
 
 ### **Shipment Management**  
-- **PATCH /order-shipments/:shipment_id/status**: Update shipment status (e.g., "shipped", "delivered").
-- **GET /order-shipments/:shipment_id/status**: Retrieve the current status of a shipment.
-- **POST /order-shipments/:shipment_id/cancel**: Request shipment cancellation if eligible.
-- **POST /order-shipments/:shipment_id/assign**: Assign a delivery person to a shipment.
-- **POST /order-shipments/:shipment_id/confirm-delivery**: Validate the delivery confirmation code and mark the shipment as delivered.
-- **GET /order-shipments/:shipment_id/delivery-person**: Retrieve delivery person information for a shipment.
+- **PATCH /order-shipments/status**: Update shipment status (e.g., "shipped", "delivered").
+- **POST /order-shipments/cancel**: Request shipment cancellation if eligible.
+- **POST /order-shipments/assign**: Assign a delivery person to a shipment.
+- **POST /order-shipments/confirm-delivery**: Validate the delivery confirmation code and mark the shipment as delivered.
 
 ---
 
