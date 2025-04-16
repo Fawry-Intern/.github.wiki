@@ -1,6 +1,6 @@
 # Home
 
-## Introduction
+## About 
 Our e-commerce platform is designed with a **single merchant model**, where a single vendor manages all products, inventory, and order fulfillment. This architecture ensures seamless **order processing, optimized inventory tracking, secure payment handling, and efficient customer interactions**. The **admin** holds full control over the system, allowing for centralized management and streamlined business operations.
 
 To achieve high performance and scalability, our platform follows a **microservices architecture**, ensuring modularity and maintainability.
@@ -11,10 +11,9 @@ To achieve high performance and scalability, our platform follows a **microservi
 Our platform is built using modern technologies to ensure **scalability, efficiency, and maintainability**:
 
 **Backend**: Spring Boot (Microservices Architecture)  
-**Frontend**: Angular (Dynamic & Responsive UI)  
+**Frontend**: Angular
 **Database**: PostgreSQL (Relational DB) + Liquibase (DB Versioning)  
-**Containerization & Deployment**: Docker & Kubernetes  
-**Messaging & Event Streaming**: RabbitMQ / Kafka  
+**Messaging & Event Streaming**: Kafka  
 
 ---
 
