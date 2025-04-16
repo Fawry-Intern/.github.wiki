@@ -1,6 +1,6 @@
-## **Deployment Instructions**
+## **Environment setup**
 
-### **Step 1: Environment Setup**
+### **Step 1: Repository installation & Docker images**
 
 #### For Linux Users  
 Run the [Linux Setup Script](https://github.com/Fawry-Intern/infrastructure/blob/main/linux_setup.sh):
