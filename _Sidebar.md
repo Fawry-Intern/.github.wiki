@@ -14,5 +14,5 @@
 
 
 ## Developer Guide
-- [Deployment Guide](Deployment%20Guide)
+- [Environment setup](Environment%20Setup)
 - [Contribution Guide](Contribution%20Guide)
