@@ -8,12 +8,11 @@ To achieve high performance and scalability, our platform follows a **microservi
 ---
 
 ## Tech Stack
-Our platform is built using modern technologies to ensure **scalability, efficiency, and maintainability**:
 
-**Backend**: Spring Boot (Microservices Architecture)  
-**Frontend**: Angular
-**Database**: PostgreSQL (Relational DB) + Liquibase (DB Versioning)  
-**Messaging & Event Streaming**: Kafka  
+- **Backend**: Spring Boot (Microservices Architecture)  
+- **Frontend**: Angular
+- **Database**: PostgreSQL + Liquibase (DB Versioning)  
+- **Messaging & Event Streaming**: Kafka  
 
 ---
 
