@@ -49,9 +49,7 @@ classDiagram
         +Fetches product details for inventory
     }
 
-    class OrderAPI {
-        +Retrieves product details for orders
-    }
+
 
     class NotificationAPI {
         +Sends product update notifications
@@ -65,7 +63,6 @@ classDiagram
     %% Relationships
     GatewayAPI --|> ProductAPI: routes requests
     StoreAPI --|> ProductAPI: fetches product details
-    OrderAPI --|> ProductAPI: retrieves product info
     ProductAPI --|> NotificationAPI: triggers notifications
 ```
 
