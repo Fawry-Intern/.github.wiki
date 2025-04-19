@@ -37,4 +37,4 @@ An inspiring moment with <b>Eng. Mohamed Saad</b> , who supported and guided us 
 
 ### 🙌 Final Words
 
-This internship has been more than just a project - it's been a journey of growth, collaboration, and learning. We're grateful to Fawry, our mentors, and each other for making it such a memorable experience.
+it's been a journey of growth, collaboration, and learning. We're grateful to Fawry, our mentors, and each other for making it such a memorable experience.
