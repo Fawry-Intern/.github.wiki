@@ -31,7 +31,8 @@ A memorable picture with <b>Eng. Hany</b>, whose insights and mentorship were in
 #### With Eng. Mohamed Saad  
 An inspiring moment with <b>Eng. Mohamed Saad</b> , who supported and guided us throughout our journey.
 
-![IMG20250417164958](https://github.com/user-attachments/assets/53e5492b-c486-4161-ab2e-992b17f711e8)
+![IMG_20250419_171823_656](https://github.com/user-attachments/assets/121aeeb1-e05d-495c-bd9f-21e93979f3b4)
+
 
 ---
 
