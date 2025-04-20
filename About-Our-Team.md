@@ -4,12 +4,20 @@ We are a passionate group of interns who had the opportunity to work together du
 
 ### 🔹 Team Members
 
-- [Hossam Hatem](https://github.com/7ossam7atem1)  
-- [Abdelrhman Sersawy](https://github.com/Abdelrhmansersawy)  
-- [Ahmed Yahia](https://github.com/AhmedYahia74)  
-- [Mostafa Tarek](https://github.com/Deesha165)  
-- [Muhammad Hussein](https://github.com/MuhammedHussein3)
+- **Hossam Hatem**  
+  [GitHub](https://github.com/7ossam7atem1) · [LinkedIn](https://www.linkedin.com/in/hossamhatemm/)
 
+- **Abdelrhman Sersawy**  
+  [GitHub](https://github.com/Abdelrhmansersawy) · [LinkedIn](https://www.linkedin.com/in/sersawy/)
+
+- **Ahmed Yahia**  
+  [GitHub](https://github.com/AhmedYahia74) · [LinkedIn](https://www.linkedin.com/in/ahmed-yahia-41aa7a244/)
+
+- **Mostafa Tarek**  
+  [GitHub](https://github.com/Deesha165) · [LinkedIn](https://www.linkedin.com/in/mustafa-tarek-730139259/)
+
+- **Muhammad Hussein**  
+  [GitHub](https://github.com/MuhammedHussein3) · [LinkedIn](https://www.linkedin.com/in/muhammad-hussein23/)
 ---
 
 ### 📸 Moments from the Internship
