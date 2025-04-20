@@ -17,22 +17,22 @@ We are a passionate group of interns who had the opportunity to work together du
 #### Team Picture  
 Our squad during a casual and fun moment - full of good vibes and team spirit!
 
-![vibes](https://github.com/user-attachments/assets/1f02c07e-adf7-481b-8e52-823c0a70844e)
+![vibes](https://github.com/user-attachments/assets/67e8dea7-4355-4af6-930b-bee0da38adf5)
+
 
 ---
 
 #### With [Eng. Hany Ahmed](https://www.linkedin.com/in/hanyahmed/)
 A memorable picture with <b>Eng. Hany</b>, whose insights and mentorship were incredibly valuable.
 
-![IMG_20250419_171715_460](https://github.com/user-attachments/assets/d97a7088-c10b-44b0-ab29-6c1a6d161444)
+![IMG_20250419_171715_460 (1)](https://github.com/user-attachments/assets/af638657-760b-404d-9a7c-a28a75fd975c)
 
 ---
 
 #### With [Eng. Muhammad Saad](https://www.linkedin.com/in/muhammad-saad-01/)
 An inspiring moment with <b>Eng. Muhammad Saad</b> , who supported and guided us throughout our journey.
 
-![IMG_20250419_171823_656](https://github.com/user-attachments/assets/121aeeb1-e05d-495c-bd9f-21e93979f3b4)
-
+![IMG_20250419_171823_656](https://github.com/user-attachments/assets/44d0e2ad-f465-4ff7-96f7-c3da62d020b0)
 
 ---
 
