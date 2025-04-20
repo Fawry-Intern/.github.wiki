@@ -21,15 +21,15 @@ Our squad during a casual and fun moment - full of good vibes and team spirit!
 
 ---
 
-#### With Eng. Hany  
+#### With [Eng. Hany Ahmed](https://www.linkedin.com/in/hanyahmed/)
 A memorable picture with <b>Eng. Hany</b>, whose insights and mentorship were incredibly valuable.
 
 ![IMG_20250419_171715_460](https://github.com/user-attachments/assets/d97a7088-c10b-44b0-ab29-6c1a6d161444)
 
 ---
 
-#### With Eng. Mohamed Saad  
-An inspiring moment with <b>Eng. Mohamed Saad</b> , who supported and guided us throughout our journey.
+#### With [Eng. Muhammad Saad](https://www.linkedin.com/in/muhammad-saad-01/)
+An inspiring moment with <b>Eng. Muhammad Saad</b> , who supported and guided us throughout our journey.
 
 ![IMG_20250419_171823_656](https://github.com/user-attachments/assets/121aeeb1-e05d-495c-bd9f-21e93979f3b4)
 
